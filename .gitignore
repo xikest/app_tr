@@ -1,0 +1,12 @@
+storage-service.json
+kiwoom_api.log
+auth_tokens_kiwoom_real.json
+app_tr.log
+auth_tokens_kis_real.json
+core/accountmonitor.py
+auth_tokens_kis1.json
+auth_tokens_kis2.json
+pf_collection/pnl_reports.paraquet
+pf_collection/holdings.parquet
+upload_docker_app_trader.py
+cleaner.py
